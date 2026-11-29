@@ -21,3 +21,11 @@ A simple command-line application to manage tasks.
 A command-line quiz game that tests basic computer knowledge of users.
 
 [View Project](./Quiz-Game/)
+
+### 4. Number Guesser
+
+A simple guessing game where the computer generates a random number, and the user tries to guess it with hints.
+
+[View Project](./Number-Guesser/)
+
+
