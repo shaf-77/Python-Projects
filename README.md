@@ -12,7 +12,7 @@ A simple command-line Snake Water Gun game where the player plays against the co
 
 ### 2. To-Do List
 
-A simple command-line application to manage tasks.
+A command-line application to manage tasks.
 
 [View Project](./To-Do-List/)
 
@@ -24,7 +24,7 @@ A command-line quiz game that tests basic computer knowledge of users.
 
 ### 4. Number Guesser
 
-A simple guessing game where the computer generates a random number, and the user tries to guess it with hints.
+A guessing game where the computer generates a random number, and the user tries to guess it with hints.
 
 [View Project](./Number-Guesser/)
 
