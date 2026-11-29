@@ -1,4 +1,4 @@
-# Snake Water Gun Game 🐍💧🔫
+# Snake Water Gun Game 
 
 A simple Snake Water Gun game made using Python.
 
