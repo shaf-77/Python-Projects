@@ -28,4 +28,9 @@ A guessing game where the computer generates a random number, and the user tries
 
 [View Project](./Number-Guesser/)
 
+### 5. Choose Your Own Adventure Game
+
+A text-based adventure game where players make choices at different stages of a journey. Each decision leads to a different path and outcome, resulting in either winning or losing the game.
+
+[View Project](./Choose-Your-Own-Adventure-Game/)
 
