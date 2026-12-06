@@ -8,6 +8,6 @@ The game starts by asking the player's name and welcoming them to the adventure.
 
 ## Concepts
 
-Nested Conditional Statements (if, elif, else)
+- Nested Conditional Statements (if, elif, else)
 
-String Methods (lower())
+- String Methods (lower())
